@@ -23,20 +23,17 @@ function updateSummary() {
   document.getElementById('net-balance').textContent = formatCurrency(totalIncome - totalExpense);
 }
 
-
 function renderTransactions() {
   const tbody = document.getElementById('transaction-list');
   tbody.innerHTML = ''; 
   transactions.forEach((tx, index) => {
     const tr = document.createElement('tr');
-
-    
+  
     const tdDate = document.createElement('td');
     
     tdDate.textContent = new Date(tx.date).toLocaleDateString();
     tr.appendChild(tdDate);
-
-
+    
     const tdDesc = document.createElement('td');
     tdDesc.textContent = tx.description;
     tr.appendChild(tdDesc);
@@ -44,7 +41,6 @@ function renderTransactions() {
     const tdType = document.createElement('td');
     tdType.textContent = tx.type.charAt(0).toUpperCase() + tx.type.slice(1);
     tr.appendChild(tdType);
-
 
     const tdAmount = document.createElement('td');
     tdAmount.textContent = formatCurrency(tx.amount);
@@ -66,7 +62,6 @@ function renderTransactions() {
     tbody.appendChild(tr);
   });
 }
-
 
 document.getElementById('transaction-form').addEventListener('submit', function(e) {
   e.preventDefault();
