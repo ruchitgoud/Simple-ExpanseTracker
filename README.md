@@ -32,8 +32,8 @@ All you need is a modern web browser (Chrome, Firefox, Edge, Safari, etc.).
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/ruchitgoud/BasicExpanseTracker-PC.git
-   cd BasicExpanseTracker-PC
+   git clone https://github.com/ruchitgoud/ExpanseTracker-PC.git
+   cd ExpanseTracker-PC
    ```
 
 2. **Open in browser**
