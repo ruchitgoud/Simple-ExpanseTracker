@@ -1,6 +1,7 @@
 # 💰 Expanse Tracker
 
-A clean, lightweight expense tracker built with vanilla HTML, CSS, and JavaScript. Track your income and expenses, view a real-time summary of your finances, and manage transactions — all from your browser with no backend required.
+A clean, lightweight expense tracker built with vanilla HTML, CSS, and JavaScript. 
+Track your income and expenses, view a real-time summary of your finances, and manage transactions — all from your browser with no backend required.
 
 ---
 
@@ -18,9 +19,9 @@ A clean, lightweight expense tracker built with vanilla HTML, CSS, and JavaScrip
 
 ## 📸 Preview
 
-| Summary Dashboard | Transaction Form | Transaction List |
-|---|---|---|
-| Total Income, Expenses & Net Balance cards | Add new transactions with description, amount & type | Tabular history with delete actions |
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/e5d8afd8-ebb8-4e8f-966f-a99d89fb4cd0" width="500" alt="Preview"/>
+</p>
 
 ---
 
@@ -46,25 +47,13 @@ All you need is a modern web browser (Chrome, Firefox, Edge, Safari, etc.).
 
 ---
 
-## 📁 Project Structure
-
-```
-TrackMySpend(alpha)/
-├── index.html    # Main HTML page (app layout & structure)
-├── style.css     # Styling (responsive, clean UI)
-├── script.js     # Core logic (transactions, localStorage, DOM updates)
-└── README.md     # You are here
-```
-
----
-
 ## 🛠️ Tech Stack
 
 | Technology | Purpose |
 |---|---|
-| **HTML5** | Semantic page structure |
-| **CSS3** | Styling, Flexbox layout, responsive media queries |
-| **JavaScript (ES6+)** | localStorage API, event handling |
+| ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) | Page structure |
+| ![CSS](https://img.shields.io/badge/css-%23663399.svg?style=for-the-badge&logo=css&logoColor=white) | Styling, layout, responsive |
+| ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) | localStorage API, event handling |
 
 ---
 
@@ -74,6 +63,18 @@ TrackMySpend(alpha)/
 2. **Summary Updates** — The summary cards (Total Income, Total Expenses, Net Balance) recalculate automatically after every change.
 3. **Data Persistence** — Transactions are serialized as JSON and stored in `localStorage`. On page load, existing transactions are restored.
 4. **Deleting a Transaction** — Click the *Delete* button on any row to remove it. The summary updates immediately.
+
+---
+
+## 📁 Project Structure
+
+```
+TrackMySpend(alpha)/
+├── index.html    # Main HTML page (app layout & structure)
+├── style.css     # Styling (responsive, clean UI)
+├── script.js     # Core logic (transactions, localStorage, DOM updates)
+└── README.md     # You are here
+```
 
 ---
 
