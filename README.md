@@ -69,11 +69,11 @@ All you need is a modern web browser (Chrome, Firefox, Edge, Safari, etc.).
 ## 📁 Project Structure
 
 ```
-TrackMySpend(alpha)/
-├── index.html    # Main HTML page (app layout & structure)
-├── style.css     # Styling (responsive, clean UI)
-├── script.js     # Core logic (transactions, localStorage, DOM updates)
-└── README.md     # You are here
+Simple-ExpanseTracker/
+├── index.html
+├── style.css
+├── script.js
+└── README.md
 ```
 
 ---
