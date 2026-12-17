@@ -5,7 +5,7 @@ Track your income and expenses, view a real-time summary of your finances, and m
 
 ---
 
-## ✨ Features
+## Features
 
 - **Income & Expense Tracking** — Log transactions as either income or expense with a description and amount.
 - **Live Financial Summary** — Instantly see your total income, total expenses, and net balance at a glance.
@@ -17,7 +17,7 @@ Track your income and expenses, view a real-time summary of your finances, and m
 
 ---
 
-## 📸 Preview
+## Preview
 
 <p align="center">
   <img src="https://github.com/user-attachments/assets/e5d8afd8-ebb8-4e8f-966f-a99d89fb4cd0" width="500" alt="Preview"/>
@@ -25,7 +25,7 @@ Track your income and expenses, view a real-time summary of your finances, and m
 
 ---
 
-## 🚀 Getting Started
+## Getting Started
 
 All you need is a modern web browser (Chrome, Firefox, Edge, Safari, etc.).
 
@@ -57,7 +57,7 @@ All you need is a modern web browser (Chrome, Firefox, Edge, Safari, etc.).
 
 ---
 
-## 💡 How It Works
+## How It Works
 
 1. **Adding a Transaction** — Fill in the description, amount, and select income or expense. Click *Add Transaction* to save.
 2. **Summary Updates** — The summary cards (Total Income, Total Expenses, Net Balance) recalculate automatically after every change.
@@ -66,7 +66,7 @@ All you need is a modern web browser (Chrome, Firefox, Edge, Safari, etc.).
 
 ---
 
-## 📁 Project Structure
+## Project Structure
 
 ```
 Simple-ExpanseTracker/
@@ -78,7 +78,7 @@ Simple-ExpanseTracker/
 
 ---
 
-## 📄 License
+## License
 
 This project is open source and available under the [MIT License](LICENSE).
 
